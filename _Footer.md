@@ -14,3 +14,10 @@
 * Nathan: Yesterday after attending classes I reviewed my notes, wrote the Hello World program, and practiced some commands in Git Bash. Today I will study and practice the Java material in class. No roadblocks today.
 * Zahtae: Yesterday learned how to push, create and pull repositories (Github) from the terminal. Today I will learn how to make code & use a terminal with an IDE (IntelliJ). My roadblock will be installing JDK on MacOS.
 * Yasin: Yesterday I also practiced Git commands, environment variables, and file permissions. Today I will learn more about Git commands because I'm more familiar with Java. My roadblock is package managers.
+# Thursday
+* Jacob: Yesterday I got IntelliJ working, took notes during class, and practiced my Java skills. Today I plan to review notes, practice more Java and my understanding of Git. There are no roadblocks.
+* James: Yesterday I practiced making classes and objects in Java and running simple programs in IntelliJ. Today I will study new Java material. There are no roadblocks.
+* Yasin: Yesterday I familiarized myself with IntelliJ and VSCode. Today I'm going to review more of Java and Git commands. There are no roadblocks.
+* Abdul: Yesterday I took notes during class, I used Git commands to pull class notes from the Git repository. Today I will focus on learning Java. My roadblock is learning Java for the first time. My roadblock yesterday was the hacker rank challenges.
+* Zahtae: Yesterday I learned how to create objects, overloading and overriding. Today we will learn about constructors. I had no roadblocks.
+* Nathan: Yesterday I hand-copied notes from the Git repository. Today I will study notes and transpose more from the repository. There are no roadblocks.
