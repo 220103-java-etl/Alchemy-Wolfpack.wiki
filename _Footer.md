@@ -21,3 +21,10 @@
 * Abdul: Yesterday I took notes during class, I used Git commands to pull class notes from the Git repository. Today I will focus on learning Java. My roadblock is learning Java for the first time. My roadblock yesterday was the hacker rank challenges.
 * Zahtae: Yesterday I learned how to create objects, overloading and overriding. Today we will learn about constructors. I had no roadblocks.
 * Nathan: Yesterday I hand-copied notes from the Git repository. Today I will study notes and transpose more from the repository. There are no roadblocks.
+# Friday
+* Jacob: Yesterday I reviewed a bit of the material from earlier in the week about Git commands and learned more about Java. Today I plan to do more of the same and on Sunday I plan on practicing and preparing for QC next week. There are no roadblocks.
+* Yasin: Yesterday I made flashcards for Java terms. Today I will go over Git commands. There are no roadblocks yet.
+* James: Yesterday I studied constructors and abstract classes. Today I will study new material. There are no roadblocks.
+* Nathan: Yesterday I studied notes and wrote a small program for practice. Today I will review notes for the material. There are no roadblocks.
+* Zahtae: Yesterday I learned about Wrapper classes. Today I will make code using the four pillars. There are no roadblocks.
+* Abdul: Yesterday I studied Linux commands, OOP pillars, and Git commands. Today I will study Java. The roadblock is learning new material.
