@@ -15,4 +15,11 @@
 * Zahtae: Yesterday I reviewed concepts from last week. I made simple code in IntelliJ. Today will complete a quiz. No roadblocks.
 * Abdul: Yesterday I attended both the QC and 1 on 1 mock interview, I also practiced the prior week's study materials. Today I am preparing for the quiz. Roadblocks are the new Java material.
 
+#Wednesday
+Yasin: Yesterday I studied material from what I missed on the quiz as well as String methods and variable scopes. Today I will go over some more of yesterday's material and today's material. There are no roadblocks yet.
+James: Yesterday I did the access modifiers and string concatenation labs. Today I will do the control flow statement labs, as well as studying new material. There are no roadblocks yet.
+Jacob: Yesterday I took notes during class, did well on the quizzes, prepared for the project. Today I will continue to take notes during class and would like to get started on the project if there is anything I am able to get a jump start on. There are no roadblocks yet.
+Zahtae- Yesterday I reviewed material from last week & StringBuilder. Today I will go over new material. My roadblocks are understanding StringBuffers & StringBuilder.
+Nathan: Yesterday I reviewed notes and experimented with String object methods that were discussed in class. Today I will go over new material. There are no roadblocks yet.
+Abdul: Yesterday I reviewed the quizzes, I also practiced some Java codes (creating classes, for loops, if/else statements, got more familiar with IntelliJ), I also read the project policy guidelines. Today I will practice more Java. Roadblocks so far is learning new Java material.
 
