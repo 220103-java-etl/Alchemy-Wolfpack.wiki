@@ -31,3 +31,10 @@
 * Zahtae: Yesterday I learned about the heap and stack method. Today I will go over take notes and study concepts. Roadblock is implementing c.r.u.d.
 * Nathan: Yesterday I replicated the LibraryAppDatabase and reviewed notes. Today I will go over notes and study. There are no roadblocks.
 
+#Friday
+* Yasin: Yesterday I studied the Collection Hierarchy and reviewed yesterday's notes. Today I will try to review material that we learned this week. Roadblock for me so far was understanding testing.
+* James: Yesterday I studied the Collection API. Today I will review exceptions and try-catch blocks. There are no roadblocks.
+* Jacob: Yesterday I took notes, practiced Java, practiced CRUD methods, using the ArrayList. Today I will continue taking notes and take the practice coding quiz to prepare for next week's QC. There are no roadblocks. 
+* Zahtae: Yesterday I studied ArrayLists. Today I will review week #1 and week #2 material. Roadblocks is c.r.u.d.
+* Abdul: Yesterday I continued reading the book on Java basics. Today I will also continue reading that book and I will practice prior class material. My roadblock is trying to understand how Java works.
+* Nathan: Yesterday I reviewed notes from class. Today I will review notes and practice coding with the practice quiz. There are no roadblocks.
