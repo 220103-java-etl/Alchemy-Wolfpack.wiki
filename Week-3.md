@@ -1,4 +1,5 @@
 # Monday
+* Holiday
 
 # Tuesday
 
@@ -13,3 +14,17 @@
 * Nathan - Yesterday I studied last week's material. Today I will take notes and get started on Project 1. No roadblocks. 
 
 * Abdul - Yesterday I studied week 2 material and studied from a book on Java Basics. Today I will continue studying Java. My roadblock is the Java coding challenge. 
+
+# Wednesday
+
+* James - Yesterday I worked on building out login flow for my project. Today I will study new material and continue working on my project. No roadblocks.
+
+* Yasin - Yesterday I begin the design phase of my project. Also I went over concepts I missed from the quiz. Today I will continue working on my project and look over today's notes. No roadblocks.
+
+* Abdul - Yesterday I reviewed concepts from the quiz. I also continued to study Java (control flow and others), and created my AWS account. Today I will continue to study Java. My roadblock is fully understanding some Java concepts. 
+
+* Zahtae - Yesterday I reviewed Set’s, Queue’s & Map Key’s. Today I will start Project 1. Roadblocks are JUNIT & Generics.
+
+* Jacob - Yesterday I studied for QC, created an AWS account, and reviewed some concepts I had trouble with from the quiz. Today, I will take notes on SQL and PostgreSQL, and begin planning my project. No roadblocks. 
+
+* Nathan - Yesterday I corrected areas in my notes that had errors, and reviewed quiz questions. Today, I will review notes from today's material. No roadblocks. 
