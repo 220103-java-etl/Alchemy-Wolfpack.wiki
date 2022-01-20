@@ -28,3 +28,17 @@
 * Jacob - Yesterday I studied for QC, created an AWS account, and reviewed some concepts I had trouble with from the quiz. Today, I will take notes on SQL and PostgreSQL, and begin planning my project. No roadblocks. 
 
 * Nathan - Yesterday I corrected areas in my notes that had errors, and reviewed quiz questions. Today, I will review notes from today's material. No roadblocks. 
+
+# Thursday
+
+* James - Yesterday I worked more on project 1, building out the CLI flow. Today I will study SQL and work more on the project. My roadblock is understanding how my java code will connect to the DB (which will hopefully be cleared up today).
+
+* Yasin - Yesterday I did the SQL assignment. Today I will work on project 1 and review todays notes. No roadblocks. 
+
+* Jacob - Yesterday I took notes on SQL and got set up in Dbeaver. Today I will get started on project 1. No roadblocks.
+
+* Zahtae - Yesterday I worked on project 1. Today I will continue on the project and review Key, HashSet, & SQL material. Roadblocks are Keys, JUNIT
+
+* Nathan - Yesterday I worked a bit on project 1, and took notes. Today I will work more on my project. No roadblocks.
+
+* Abdul - Yesterday I started working on PostgreSQL, practicing statements. Today I will study Java. Roadblock is creating objects in Java.
