@@ -42,3 +42,18 @@
 * Nathan - Yesterday I worked a bit on project 1, and took notes. Today I will work more on my project. No roadblocks.
 
 * Abdul - Yesterday I started working on PostgreSQL, practicing statements. Today I will study Java. Roadblock is creating objects in Java.
+
+# Friday
+
+* James - Yesterday I built out models for User and Request in my project. Today I will study DBMS and start setting up the database connection in my project. My roadblock now is knowing how to connect my java back end to a front end.
+
+* Yasin - Yesterday I looked over notes, and watched videos on joins. Today I will work on my project. My roadblock is understanding how to connect a database to a project.
+
+* Jacob - Yesterday I took notes and practiced SQL and Java. I also prepared for my project. Today/this weekend I will work on the project and do the retake challenge and study for QC/quizzes. No roadblocks.
+
+* Nathan - Yesterday I worked on project 1 and reviewed notes. Today I'll continue working on project 1. No roadblocks. 
+
+* Zahtae - Yesterday I worked on project 1. Today I will do some coding challenges. Roadblocks are Map keys.
+
+* Abdul - Yesterday I studied Java topics. Today I will continue studying Java and work on the project. My roadblock is understanding certain Java topics. 
+
