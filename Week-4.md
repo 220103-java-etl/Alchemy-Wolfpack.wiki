@@ -16,3 +16,10 @@
 * Zahtae - Yesterday I worked on the project1. Today I will finish the CRUD method and begin the front end. Roadblocks none.
 * Yasin - Yesterday I worked on my project and the html assignment. Today I will continue working on the backend of my project. No roadblocks.
 * Abdul - Yesterday I worked on the html assignment and worked on the project. Today I will continue working on the project. Roadblock is confusion from material covered.
+
+#Thursday
+* Nathan - Yesterday I began servlet side of project 1. Today I will continue working on project 1. No roadblock.
+* James - Yesterday I worked on the backend and homepage of project 1. Today I will continue working on services, servlets, and frontend of project 1. No roadblocks.
+* Zahtae -Yesterday I worked on the front end of project 1. Today I will try to get the servlet working finish both front end and back. No Roadblocks.
+* Jacob - Yesterday I took notes in class and worked on project 1. Today I will continue to take notes and work on project 1. My roadblock is getting the servlet to work properly.
+* Yasin - Yesterday I re-watched the lecture and got my servlets working on example project. Today I will work on my project. No roadblocks.
