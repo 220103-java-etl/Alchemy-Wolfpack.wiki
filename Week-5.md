@@ -1,4 +1,4 @@
-#Monday
+# Monday
 
 Zahtae - Yesterday I worked on the servlet for project 1. Today I will continue to work on project 1. Roadblocks are dealing with status codes. 
 
