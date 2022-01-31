@@ -1,3 +1,5 @@
+#Monday
+
 Zahtae - Yesterday I worked on the servlet for project 1. Today I will continue to work on project 1. Roadblocks are dealing with status codes. 
 
 James - Yesterday I work on styling project 1. Today I will add javascript to front end. No roadblocks.
