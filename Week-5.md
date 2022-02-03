@@ -40,3 +40,19 @@ Abdul - Yesterday I worked on the project & studied for QC, I worked on the back
 
 James - Yesterday I refactored request form to use AJAX. Today I will continue to work on my project. My roadblock would be getting session data into my application.
 
+# Thursday
+
+James - Yesterday I worked on my project and studied for QC. Today I will hopefully finish my project and practice presenting. My roadblock is TIME.
+
+Jacob - Yesterday I worked on my project and studied for QC. Today I will get app driver running and continue studying. My roadblock is getting IntelliJ and Tomcat to access a port that is not in use.
+
+Abdul - Yesterday I worked on the project and study for the QC. Today I will continue working on the project. Roadblocks using Java build in classes and it’s methods on my project.
+
+Yasin - Yesterday I worked on my project and studied for QC. Today I will continue both tasks and finish my project. My roadblock was getting Tomcat to work properly yesterday.
+
+Zahtae - Yesterday - will be continued. Today, will be continued. Roadblock is Apple MacBook.
+
+Nathan - Yesterday I worked on my project's frontend and servlets encountering an error. Today I try to fix my project's problem and continue working on it. My roadblock is the error.
+
+
+
