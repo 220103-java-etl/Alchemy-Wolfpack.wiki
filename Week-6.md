@@ -14,3 +14,11 @@
 * James: Yesterday I studied. Today I will study. No roadblocks.
 * Zahtae: Yesterday I reviewed threads and worked on the project. Today I’ll finish the project. My roadblock is Java threads.
 
+# Wednesday
+* Jacob: Yesterday I took notes and followed along with the code examples in class. Today I will do the same and look over the project 2 guidelines to prepare for it. There are no roadblocks.
+* Zahtae: Yesterday I worked on project 1. Today I will try to finish p1 & review all lectures. Git is my roadblock.
+* Abdul: Yesterday I worked on project 1. Today I will continue to work on project 1. Java is my roadblock.
+* Yasin: Yesterday I looked over notes. Today I will look over notes again. My roadblock is fully understanding this week's material.
+* James: Yesterday I looked over notes and worked on project 1. Today I will study new material. There are no roadblocks.
+* Nathan: Yesterday I worked on the front end of my project 1. Today I will continue working on my project 1. My roadblock is AJAX.
+
