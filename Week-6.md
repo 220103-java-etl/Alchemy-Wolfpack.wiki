@@ -22,3 +22,13 @@
 * James: Yesterday I looked over notes and worked on project 1. Today I will study new material. There are no roadblocks.
 * Nathan: Yesterday I worked on the front end of my project 1. Today I will continue working on my project 1. My roadblock is AJAX.
 
+# Thursday
+* Jacob: Yesterday I took notes and followed along with the code examples in class. Today I will study for QC and will continue to take notes and follow along with code examples. There are no roadblocks.
+* Zahtae: Yesterday I completed 75% of the project. Today I will study for QC & finish the project. Roadblock is time.
+* Nathan: Yesterday I got my form submission on project 1 working. Today I will try to get approval and denial working on project 1. There are no roadblocks right now.
+* Yasin: Yesterday I studied for QC by practicing JavaScript. Today I will review past concepts. My roadblock is understanding fetch API.
+* James: Yesterday I studied a little bit and did the research for graphing APIs for project 2. Today I will study for QC. No roadblocks.
+* Abdul: Yesterday I worked on my project 1, today I will continue working on the project and study for the QC. Roadblocks Java including other study materials due to the time in accordance with the study materials.
+
+
+
