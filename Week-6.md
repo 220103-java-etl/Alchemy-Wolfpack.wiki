@@ -36,5 +36,6 @@
 * James: Yesterday I studied for QC and helped Abdul work on his project. Today I will study new material. No roadblocks.
 * Nathan: Yesterday I worked on my project 1 and prepared to present it today. Today I will present it and I will study new material. No roadblocks.
 * Yasin: Yesterday I re-watched the project 2 explanation. Today I will work on the mock data. My roadblock is understanding the technologies we learned this week.
+* Zahtae: Yesterday I worked on the project. Today I will study hibernate. No roadblocks.
 
 
