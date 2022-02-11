@@ -30,5 +30,11 @@
 * James: Yesterday I studied a little bit and did the research for graphing APIs for project 2. Today I will study for QC. No roadblocks.
 * Abdul: Yesterday I worked on my project 1, today I will continue working on the project and study for the QC. Roadblocks Java including other study materials due to the time in accordance with the study materials.
 
+# Friday
+* Jacob: Yesterday I studied for QC and took notes during class. Today I will continue to take notes during class and create the CSV data for our competing team for project 2. There are no roadblocks.
+* Abdul: Yesterday I worked on my project and today I will continue working on my project and present the project undone. I will also review and study the prior materials. Roadblocks overall study materials due to the study time.
+* James: Yesterday I studied for QC and helped Abdul work on his project. Today I will study new material. No roadblocks.
+* Nathan: Yesterday I worked on my project 1 and prepared to present it today. Today I will present it and I will study new material. No roadblocks.
+* Yasin: Yesterday I re-watched the project 2 explanation. Today I will work on the mock data. My roadblock is understanding the technologies we learned this week.
 
 
