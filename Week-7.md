@@ -6,3 +6,10 @@
 * Nathan: Yesterday I reviewed last week's notes. Today I will study and take notes. No roadblocks.
 * Abdul: Yesterday I study a few of the prior study materials. I also study how the mockaroo works. I will study for the quiz and 1and1 and other materials. Roadblocks overall study materials with the time.
 
+# Tuesday
+* Jacob: Yesterday I took notes during class and followed along with the code examples. Today I will do the same and study for QC and the mock interview. There are no roadblocks.
+* Zahtae: Yesterday I studied material. Today I will study for QC. Roadblock hibernate.
+* James: Yesterday I studied for one on one. Today I will study some more. No roadblocks.
+* Yasin: Yesterday I made flashcards. Today I will study for QC. No roadblocks.
+* Nathan: Yesterday I studied last week's materials and took notes. Today I will study for QC. No roadblocks.
+* Abdul: Yesterday I study for the upcoming one and one and I also study how to use formulas on columns in mockaroo. Today I will study for the upcoming QC. Roadblocks overall study materials, especially the prior study materials.
