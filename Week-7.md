@@ -22,4 +22,14 @@
 * Nathan: Yesterday I worked on transcribing last week's notes. Today I will study for QC and work on notes. No roadblocks.
 * Abdul: Yesterday I worked on project 2, prepared for the 1and 1, attended that, and studied for the QC. Today I will study spring. Roadblocks the overall study materials with the timing and study materials.
 
+# Thursday
+* Jacob: Yesterday I studied for QC and followed along with code examples. Today I will take notes and follow along with code examples. No roadblocks.
+* Zahtae: Yesterday I studied Hibernate, bean, & spring. Today I will do the same. No Roadblocks.
+* Abdul: Yesterday I prepared for the QC and I attended the QC. Today I will continue to study spring. Roadblocks the overall study materials especially the begging study materials due to the study timing.
+* James: Yesterday I studied Spring MVC and finished the entries for project 2. Today I will study new materials. No roadblocks.
+* Yasin: Yesterday I re-watched the lecture and took notes. Today I will practice more with Spring. No roadblocks.
+* Nathan: Yesterday I prepared for QC and took notes during class. Today I will review notes from class. No roadblocks.
+
+
+
 
