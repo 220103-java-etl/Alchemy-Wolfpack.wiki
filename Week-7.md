@@ -30,6 +30,10 @@
 * Yasin: Yesterday I re-watched the lecture and took notes. Today I will practice more with Spring. No roadblocks.
 * Nathan: Yesterday I prepared for QC and took notes during class. Today I will review notes from class. No roadblocks.
 
-
-
-
+# Friday
+* Jacob: Yesterday I followed along with the code examples and finished the code demo. Today I will take notes and continue to follow along with code examples. No roadblocks.
+* Yasin: Yesterday I re-watched a little bit of yesterday's lecture. Today I will practice more with Spring. My roadblock is getting comfortable with Postman.
+* Zahtae: Yesterday I studied bean & spring-boot. Today I will do the same. No roadblocks.
+* James: Yesterday I created more endpoints for our library app demo. Today I will take notes. No roadblocks.
+* Abdul: Yesterday I overviewed the lectures regarding the spring project, today I will study the spring. Roadblocks the overall study materials especially the prior study materials with the timing.
+* Nathan: Yesterday I tried to replicate the library app demo. Today I will review this week's notes and complete the library demo. No roadblocks.
