@@ -26,6 +26,25 @@ Nathan - Yesterday I studied a bit for QC and made a personal branch for project
 
 Yasin - Yesterday I watched some videos on Spring MVC. Today I will review new material. Roadblock is differentiating between different Spring modules. 
 
+#Wednesday
+
+James - Yesterday I designed the register form, and began building the dashboard for project 2. Today I will continue working on the dashboard. No roadblocks.
+
+Yasin - Yesterday I reviewed notes. Today I will review more notes. No roadblocks.
+
+Nathan - Yesterday I reviewed notes for QC and took notes from class. Today I will work on project 2. No roadblocks.
+
+Abdul - Yesterday I attended QC. I did the testing connection with db for project 2 and I try to install talend but it didn’t work because of the incompatibility. Today I will continue study spring along with the other study materials. Roadblocks overall study materials and I am still sick.
+
+Zaddy - Yesterday I took the day all, been all QC, 1ON1, and SpringBoot out. Today I will work on project 2. My roadblock would be moving to Missouri or Virginia.
+
+Jacob - Yesterday I worked on project 2 database and took notes. Today I will work more on the project. No roadblocks.
+
+
+
+
+
+
 
 
 
