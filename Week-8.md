@@ -26,7 +26,7 @@ Nathan - Yesterday I studied a bit for QC and made a personal branch for project
 
 Yasin - Yesterday I watched some videos on Spring MVC. Today I will review new material. Roadblock is differentiating between different Spring modules. 
 
-#Wednesday
+# Wednesday
 
 James - Yesterday I designed the register form, and began building the dashboard for project 2. Today I will continue working on the dashboard. No roadblocks.
 
