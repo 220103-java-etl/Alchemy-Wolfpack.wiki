@@ -40,6 +40,19 @@ Zaddy - Yesterday I took the day all, been all QC, 1ON1, and SpringBoot out. Tod
 
 Jacob - Yesterday I worked on project 2 database and took notes. Today I will work more on the project. No roadblocks.
 
+# Thursday
+
+James - Yesterday I worked more on project 2. Today I will continue to work on project 2. No roadblocks.
+
+Yasin - Yesterday I worked on the register feature for project 2. Today I will work on my portfolio and on project 2. Roadblock is trying to understand Git workflow.
+
+Zaddy - Yesterday I watched videos on Talend. Today I will work on p2. Roadblock is Talend.
+
+Jacob - Yesterday I installed Talend. Today I will work more on project 2. No roadblocks.
+
+Abdul - Yesterday I configured the Talend using newer versions of Jdk, entered few records into the project 2 db. Today I will continue study the upcoming materials along with the prior materials. Roadblocks over all study materials and recovering from the sickness.
+
+Nathan - Yesterday I worked on login controller and got Talend running. Today I will work more on project 2 and my portfolio. No roadblocks.
 
 
 
