@@ -54,6 +54,21 @@ Abdul - Yesterday I configured the Talend using newer versions of Jdk, entered f
 
 Nathan - Yesterday I worked on login controller and got Talend running. Today I will work more on project 2 and my portfolio. No roadblocks.
 
+# Friday
+
+James - Yesterday I created the JS function to log in a user and worked with the team to fix the Database connection. Today I will work on the JS function to register a user. Roadblock is understanding Talend.
+
+Zee - Yesterday I worked on p2. Today I will continue to work on p2. No roadblock
+
+Jacob - Yesterday I rewatched some of the lecture, and practiced using Talend. Today I will continue learning Talend and use it for the project. Roadblock is time.
+
+Abdul - Yesterday I configured the Talend and started working on it. Today I will continue study the Talend along with the other study materials. Roadblocks overall study materials.
+
+Yasin - Yesterday I worked on my portfolio. Today I will rewatch the lecture on Talend. Roadblock making sure we can finish the project on time.
+
+Nathan - Yesterday I worked on project 2 and began learning Talend. Today I will continue working on project 2 and Talend. No roadblocks.
+
+ 
 
 
 
