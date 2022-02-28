@@ -1,4 +1,4 @@
-#Monday
+# Monday
 
 * Yasin: Yesterday I re-watched lectures on Talend and worked on registering a user in project 2. Today I will continue to work on project 2. My roadblock is understanding talend.
 
