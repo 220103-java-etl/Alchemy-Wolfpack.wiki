@@ -24,4 +24,17 @@
 
 * James: Yesterday I validated that login front end is working as expected with the back end. I also completed most of the register JavaScript. Today I will study talent. Roadblock Is talend.
 
+# Wednesday
+
+* Yasin: Yesterday I updated my portfolio and I tried to understand talend. Today I will work on project 2. My roadblock is still trying to understand talend
+
+* Zahtae: Yesterday worked on p2. Today I will work on p2. No roadblocks
+
+* Jacob: Yesterday I worked on the talend portion of the project. Today I will continue working on project 2, work on my portfolio, and submit more information for my employment background check. My roadblock is trying to get talend to work as intended.
+
+* Abdul: Yesterday I took the QC and studying the Talend and practice the Talend, I couldn’t filter the data because the Talend can’t read the data from the table and I spent entire night to figure it out with my effort but the problem didn’t fixed. Today I will continue study and practice Talend. Roadblocks Overall study materials.
+
+* James: Yesterday I added some form validation to register and started working in talend. Today I will continue working in talend and work on some charts. My roadblock is working in talend.
+
+* Nathan: Yesterday I worked on project 2 and updated my portfolio. Today I will take notes and work on project 2. No roadblocks.
 
