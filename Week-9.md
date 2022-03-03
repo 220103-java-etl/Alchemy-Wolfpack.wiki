@@ -38,3 +38,17 @@
 
 * Nathan: Yesterday I worked on project 2 and updated my portfolio. Today I will take notes and work on project 2. No roadblocks.
 
+# Thursday
+
+* Yasin: Yesterday I installed Jenkins and reviewed some questions in the question bank. Today I will work on and finish the project. My roadblock is still understanding talend.
+
+* Abdul: Yesterday I study Talend and study for the 1and 1 and worked on the project 2. Today I will attend the 1and 1 and working on the project. Roadblocks the overall study materials.
+
+* Zahtae: Yesterday worked on p2. Today will work on p2. No roadblocks.
+
+* Jacob: Yesterday I worked on project 2, updated my my portfolio, and submitted my employment background check verification. Today I'm going to help the team finish project 2 and study for my make-up QC. My roadblock is getting JUnit to work with the order repository interface.
+
+* Nathan: Yesterday I took my drug test and tried to understand talend. Today I will assist where needed with project 2. My roadblock is understanding talend.
+
+* James: Yesterday I worked on the dashboard visualzing the first marketing question. Today I will continue working on project 2. No roadblocks.
+
